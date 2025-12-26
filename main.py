@@ -17,3 +17,12 @@ class WhackAMole:
             else:
                 print("O", end=" ")
         print(f"\n현재 점수: {self.score}")
+
+    def whack(self, player_input):
+        if player_input == self.mole_pos:
+            print("잡았다!")
+            self.score += 10
+            return True
+        else:
+            print("놓쳤다!")
+            return False
