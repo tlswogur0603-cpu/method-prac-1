@@ -9,4 +9,11 @@ class WhackAMole:
     def spawn_mole(self):
         self.mole_pos = random.randint(1, self.size)
 
-    
+    def display(self):
+        print("\n" + "=" * 20)
+        for i in range(1, self.size + 1):
+            if i == self.mole_pos:
+                print("★", end=" ")
+            else:
+                print("O", end=" ")
+        print(f"\n현재 점수: {self.score}")
