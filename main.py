@@ -26,3 +26,16 @@ class WhackAMole:
         else:
             print("놓쳤다!")
             return False
+
+game = WhackAMole(5)
+while True:
+    game.spawn_mole()
+    game.display()
+
+    user_choice = int(input("몇번 때릴까요? (숫자 입력): "))
+    game.whack(user_choice)
+
+    if input("그만할까요? (y/n): ") == 'y':
+        break
+
+print(f"최종점수: {game.score}점!")
